@@ -1,0 +1,7 @@
+# Core application and data access
+/src/app.py                   @iiiiTony
+/src/backend/database.py      @iiiiTony
+/src/backend/routers/auth.py  @iiiiTony
+
+# Website frontend
+/src/static/                  @iiiiTony
